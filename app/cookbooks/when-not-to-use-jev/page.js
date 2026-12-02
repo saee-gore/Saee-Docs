@@ -9,11 +9,10 @@ import {
   optionOrder,
   checklist,
   sources,
-} from "../../lib/jevGuide";
-import { site } from "../../lib/content";
-import { getRun } from "../../lib/jevCases";
-import { JevKeyProvider, JevKeyPanel } from "../../components/jev/JevKey";
-import LiveRun from "../../components/jev/LiveRun";
+} from "../../../lib/jevGuide";
+import { site } from "../../../lib/content";
+import { JevKeyProvider, JevKeyPanel, SetupCode } from "../../../components/jev/JevKey";
+import LiveRun from "../../../components/jev/LiveRun";
 
 export const metadata = {
   title: "When not to use Jev · Saee Gore",

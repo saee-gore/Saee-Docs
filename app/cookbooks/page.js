@@ -36,18 +36,15 @@ export default function CookbooksIndex() {
             <p>A plain-English analytics assistant, built around a rule: models suggest, the system decides.</p>
           </Link>
 
-          {mockCookbooks.map((b) => (
-            <article key={b.title} className="card">
-              <span className="pill">
-                {b.chapters} chapters · {b.level}
-              </span>
-              <h3>{b.title}</h3>
-              <p>{b.summary}</p>
-              <div className="links">
-                <span style={{ color: "var(--muted)" }}>Sample data</span>
-              </div>
-            </article>
-          ))}
+          <Link
+            href="/cookbooks/when-not-to-use-jev"
+            className="card"
+            style={{ textDecoration: "none", color: "var(--text)" }}
+          >
+            <span className="pill">Guide · jev-1.13.0</span>
+            <h3>When not to use Jev</h3>
+            <p>The jobs Jev shouldn&rsquo;t do, what &ldquo;can&rsquo;t hallucinate&rdquo; covers, and every known failure mode with a reproduction and a workaround.</p>
+          </Link>
 
           <article className="card placeholder">
             <span className="pill">Coming soon</span>

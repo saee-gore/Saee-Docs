@@ -11,6 +11,8 @@ Personal portfolio for Saee Gore, Software Developer & Educator.
       cookbooks/
         page.js              Cookbooks index (includes sample entries)
         jevlytics/           Jevlytics cookbook overview and chapter pages
+        when-not-to-use-jev/
+        page.js            Guide: when not to use Jev, with jev-1.13 failure modes
     components/
       ThemeToggle.js         Light and dark theme button
     lib/
